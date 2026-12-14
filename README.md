@@ -11,7 +11,16 @@ It is two working WordPress sites. The first is a dated site like the ones many 
 
 More screenshots, including phones, are in [docs/screenshots](docs/screenshots).
 
-## Run it
+## Try it in your browser
+
+- [Open the rebuilt site](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aaronwsmith12/local-business-demo/main/demo/after.json)
+- [Open the old site](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aaronwsmith12/local-business-demo/main/demo/before.json)
+
+Nothing to install. Each one builds a private copy of the site in your browser, which takes about a minute, so a computer works better than a phone. You are logged in as an admin, so you can also open a page in Elementor. Nothing you change is sent to anyone.
+
+The browser version leaves out the page cache, and it runs slower than a real host. Use the speed results below, not how fast it feels.
+
+## Run it on your computer
 
 You need Node 20 or newer. Run `npm install` once, then:
 
@@ -76,6 +85,7 @@ Things to know about these numbers:
 | `after/plugin/` | Service pages, the ACF field group, quote form, schema, speed settings |
 | `after/setup.php` | Creates the pages, services, products and SEO settings |
 | `shared/` | Products and photos used by both sites |
+| `demo/` | The browser versions linked above |
 
 - Home, About and Contact are built with free Elementor widgets and can be edited in Elementor.
 - Service pages use one ACF field group (headline, photo, starting price, unit, time, what is included), shown with `the_field()` in `after/theme/single-service.php`.
