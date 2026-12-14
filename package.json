@@ -1,0 +1,19 @@
+{
+  "name": "local-business-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A made-up garden care business: dated site before, WordPress and Elementor rebuild after.",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "measure": "node scripts/measure.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@wp-playground/cli": "3.1.68"
+  },
+  "devDependencies": {
+    "lighthouse": "13.8.0",
+    "puppeteer-core": "26.1.0"
+  }
+}

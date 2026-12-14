@@ -1,0 +1,68 @@
+<?php
+/** Same seven products and prices on both sites. Only the wording and organisation change. */
+
+return array(
+	array(
+		'image' => 'snake-plant', 'price' => '18', 'category' => 'Plants', 'stock' => 14,
+		'before_name' => 'SNAKE PLANT!!!', 'before_text' => 'Nice plant for indoors.',
+		'name'  => 'Young snake plant',
+		'note'  => 'Hard to kill. Fine in a dim corner.',
+		'text'  => "A young snake plant in a 5 inch pot. It copes with low light and a missed watering, so it suits a hallway, a bedroom or an office.\n\nKeep it out of reach of cats and dogs. The leaves upset their stomachs.",
+		'alt'   => 'Young snake plant with striped leaves in a brown pot',
+		'facts' => array( 'Pot size' => '5 inch', 'Light' => 'Low to bright, no strong midday sun', 'Water' => 'Every 2 to 3 weeks', 'Where' => 'Indoors' ),
+	),
+	array(
+		'image' => 'yucca', 'price' => '34', 'category' => 'Plants', 'stock' => 6,
+		'before_name' => 'yucca plant large', 'before_text' => 'Yucca. Ring for details.',
+		'name'  => 'Patio yucca',
+		'note'  => 'Likes full sun and dry soil.',
+		'text'  => "An upright yucca for a sunny patio. It is happy in a pot for years and only needs a drink when the soil has dried out.\n\nBring it inside before the first frost.",
+		'alt'   => 'Yucca with long yellow-green leaves in a clay pot',
+		'facts' => array( 'Pot size' => '8 inch', 'Light' => 'Full sun', 'Water' => 'When the soil is dry', 'Where' => 'Patio in summer, indoors in winter' ),
+	),
+	array(
+		'image' => 'autumn-fern', 'price' => '16', 'category' => 'Plants', 'stock' => 22,
+		'before_name' => 'FERN', 'before_text' => 'Fern for garden.',
+		'name'  => 'Shade fern',
+		'note'  => 'For the spot where nothing else grows.',
+		'text'  => "A garden fern for shady beds and the north side of the house. New leaves open yellow-green and darken through summer.\n\nPlant it in spring or fall and mulch around it to hold water in the soil.",
+		'alt'   => 'Yellow-green fern growing through dark bark mulch',
+		'facts' => array( 'Pot size' => '1 gallon', 'Light' => 'Shade or part shade', 'Water' => 'Weekly in the first summer', 'Where' => 'Garden bed' ),
+	),
+	array(
+		'image' => 'bougainvillea', 'price' => '42', 'category' => 'Plants', 'stock' => 3,
+		'before_name' => 'Pink flowers', 'before_text' => 'Beautiful pink flowers. Very popular!!',
+		'name'  => 'Pink bougainvillea',
+		'note'  => 'Months of color in a sunny spot.',
+		'text'  => "A bushy bougainvillea that flowers for months when it gets at least six hours of sun. It has thorns, so wear gloves to prune it.\n\nIt will not survive a frost. Keep it in a pot and bring it in for winter.",
+		'alt'   => 'Bougainvillea covered in bright pink flowers',
+		'facts' => array( 'Pot size' => '10 inch', 'Light' => 'Full sun', 'Water' => 'Twice a week in summer', 'Where' => 'Patio in summer, indoors in winter' ),
+	),
+	array(
+		'image' => 'lantana', 'price' => '24', 'category' => 'Plants', 'stock' => 9,
+		'before_name' => 'Lantana (pink)', 'before_text' => 'Lantana plant in pot.',
+		'name'  => 'Pink lantana',
+		'note'  => 'Flowers all summer, loved by butterflies.',
+		'text'  => "A bushy lantana with bright pink flower heads from June until the first cold nights. It likes a sunny patio and does not mind heat.\n\nKeep pets and small children away from it. The leaves and berries are poisonous.",
+		'alt'   => 'Lantana with bright pink flower heads and dark green leaves',
+		'facts' => array( 'Pot size' => '8 inch', 'Light' => 'Full sun', 'Water' => 'Twice a week in summer', 'Where' => 'Patio in summer, indoors in winter' ),
+	),
+	array(
+		'image' => 'watering-can', 'price' => '29', 'category' => 'Tools', 'stock' => 11,
+		'before_name' => 'Watering can (white)', 'before_text' => 'Watering can.',
+		'name'  => 'White metal watering can',
+		'note'  => 'Long spout, easy to aim under leaves.',
+		'text'  => "A painted metal can with a long spout, so the water goes on the soil and not on the leaves. Comfortable to carry when it is full.",
+		'alt'   => 'White metal watering can with a long spout standing on grass',
+		'facts' => array( 'Holds' => '1.5 gallons', 'Material' => 'Painted steel' ),
+	),
+	array(
+		'image' => 'potting-scoop', 'price' => '12', 'category' => 'Tools', 'stock' => 25,
+		'before_name' => 'Scoop green', 'before_text' => 'Green scoop for soil etc',
+		'name'  => 'Potting soil scoop',
+		'note'  => 'Fills pots without the mess.',
+		'text'  => "A deep scoop with high sides for filling pots and topping up planters. Rinse it under the tap when you finish.",
+		'alt'   => 'Green scoop full of potting soil on a work bench',
+		'facts' => array( 'Material' => 'Plastic', 'Length' => '11 inches' ),
+	),
+);

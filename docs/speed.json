@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-13",
+  "runs": 5,
+  "results": [
+    {
+      "device": "mobile",
+      "page": "Home",
+      "before": {
+        "runs": [
+          71,
+          71,
+          72,
+          72,
+          71
+        ],
+        "performance": 71,
+        "accessibility": 75,
+        "seo": 77,
+        "lcp": 22658.110200000006,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 1000,
+        "bytes": 6932320,
+        "requests": 31
+      },
+      "after": {
+        "runs": [
+          80,
+          80,
+          80,
+          80,
+          80
+        ],
+        "performance": 80,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 4660.5356,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 1554326,
+        "requests": 40
+      }
+    },
+    {
+      "device": "mobile",
+      "page": "Services",
+      "before": {
+        "runs": [
+          93,
+          93,
+          93,
+          93,
+          93
+        ],
+        "performance": 93,
+        "accessibility": 75,
+        "seo": 77,
+        "lcp": 2554.5391999999997,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 1004,
+        "bytes": 954579,
+        "requests": 24
+      },
+      "after": {
+        "runs": [
+          93,
+          93,
+          93,
+          93,
+          93
+        ],
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3230.0867,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 657912,
+        "requests": 11
+      }
+    },
+    {
+      "device": "mobile",
+      "page": "Shop",
+      "before": {
+        "runs": [
+          71,
+          71,
+          68,
+          68,
+          71
+        ],
+        "performance": 71,
+        "accessibility": 84,
+        "seo": 75,
+        "lcp": 17406.80835,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 1026,
+        "bytes": 4692930,
+        "requests": 31
+      },
+      "after": {
+        "runs": [
+          95,
+          95,
+          95,
+          95,
+          95
+        ],
+        "performance": 95,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2406.6126000000004,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 459133,
+        "requests": 24
+      }
+    },
+    {
+      "device": "mobile",
+      "page": "Product",
+      "before": {
+        "runs": [
+          71,
+          72,
+          71,
+          68,
+          68
+        ],
+        "performance": 71,
+        "accessibility": 83,
+        "seo": 77,
+        "lcp": 13132.562100000001,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 1020,
+        "bytes": 3867822,
+        "requests": 30
+      },
+      "after": {
+        "runs": [
+          93,
+          93,
+          93,
+          93,
+          93
+        ],
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2780.7724500000004,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 491132,
+        "requests": 23
+      }
+    },
+    {
+      "device": "desktop",
+      "page": "Home",
+      "before": {
+        "runs": [
+          80,
+          81,
+          80,
+          80,
+          84
+        ],
+        "performance": 80,
+        "accessibility": 75,
+        "seo": 77,
+        "lcp": 3807.869050000001,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 979,
+        "bytes": 6932320,
+        "requests": 31
+      },
+      "after": {
+        "runs": [
+          98,
+          98,
+          98,
+          98,
+          98
+        ],
+        "performance": 98,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1108.140475,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 23,
+        "bytes": 1141042,
+        "requests": 40
+      }
+    },
+    {
+      "device": "desktop",
+      "page": "Services",
+      "before": {
+        "runs": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "performance": 100,
+        "accessibility": 75,
+        "seo": 77,
+        "lcp": 523.6823,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 979,
+        "bytes": 954579,
+        "requests": 24
+      },
+      "after": {
+        "runs": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 283.9062,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 159378,
+        "requests": 11
+      }
+    },
+    {
+      "device": "desktop",
+      "page": "Shop",
+      "before": {
+        "runs": [
+          83,
+          82,
+          83,
+          83,
+          83
+        ],
+        "performance": 83,
+        "accessibility": 84,
+        "seo": 75,
+        "lcp": 3006.8865000000005,
+        "cls": 0.0006281061203047019,
+        "tbt": 0,
+        "ttfb": 1024,
+        "bytes": 4692930,
+        "requests": 31
+      },
+      "after": {
+        "runs": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 504.09990000000005,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 25,
+        "bytes": 459133,
+        "requests": 24
+      }
+    },
+    {
+      "device": "desktop",
+      "page": "Product",
+      "before": {
+        "runs": [
+          89,
+          89,
+          90,
+          89,
+          89
+        ],
+        "performance": 89,
+        "accessibility": 83,
+        "seo": 77,
+        "lcp": 2145.14455,
+        "cls": 0.0006281061203047019,
+        "tbt": 0,
+        "ttfb": 1021,
+        "bytes": 3542120,
+        "requests": 30
+      },
+      "after": {
+        "runs": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "performance": 100,
+        "accessibility": 96,
+        "seo": 100,
+        "lcp": 546.8303000000001,
+        "cls": 0,
+        "tbt": 0,
+        "ttfb": 24,
+        "bytes": 474216,
+        "requests": 23
+      }
+    }
+  ]
+}
