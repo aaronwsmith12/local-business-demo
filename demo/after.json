@@ -1,0 +1,100 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "wp": "7.1.5",
+    "php": "8.3"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "AUTOMATIC_UPDATER_DISABLED": true,
+        "DISABLE_WP_CRON": true
+      }
+    },
+    {
+      "step": "writeFiles",
+      "writeToPath": "/demo",
+      "filesTree": {
+        "resource": "git:directory",
+        "url": "https://github.com/aaronwsmith12/local-business-demo",
+        "ref": "main",
+        "refType": "branch"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/theme/hello-elementor.3.5.2.zip"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/woocommerce.11.3.2.zip"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/elementor.4.4.3.zip"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/advanced-custom-fields.6.8.13.zip"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/wordpress-seo.29.0.zip"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/aaronwsmith12/local-business-demo",
+        "ref": "main",
+        "refType": "branch",
+        "path": "after/theme"
+      },
+      "options": {
+        "activate": false,
+        "targetFolderName": "fernhollow"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/aaronwsmith12/local-business-demo",
+        "ref": "main",
+        "refType": "branch",
+        "path": "after/plugin"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "fernhollow-site"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require '/demo/after/setup.php';"
+    }
+  ]
+}
