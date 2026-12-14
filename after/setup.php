@@ -336,6 +336,10 @@ foreach ( array( 'cart', 'checkout', 'myaccount' ) as $private ) {
 }
 update_option( 'blog_public', '1' );
 
+// Skip the plugins' welcome pages. Otherwise the first form an admin sends lands on one.
+WPSEO_Options::set( 'should_redirect_after_install_free', false );
+delete_transient( '_wc_activation_redirect' );
+
 /* ---- Page cache ---- */
 
 // Logged-in visitors and anyone with something in the cart always get a fresh page.
