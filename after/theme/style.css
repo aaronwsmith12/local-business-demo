@@ -81,7 +81,7 @@ img { max-width: 100%; height: auto; }
 .fh-cta h2, .fh-cta p, .fh-cta a:not(.elementor-button) { color: #fff; }
 .elementor-widget-text-editor p:last-child { margin-bottom: 0; }
 .e-n-accordion-item.e-n-accordion-item { border-top: 1px solid var(--line); }
-.e-n-accordion-item > .e-n-accordion-item-title.e-n-accordion-item-title { border: 0; padding: 1.1rem 0; justify-content: space-between; gap: 1rem; }
+.e-n-accordion-item > .e-n-accordion-item-title.e-n-accordion-item-title { border: 0; padding: 1.1rem 0; justify-content: flex-start; gap: 1rem; }
 .e-n-accordion-item-title-text { font-size: 1.1rem; margin: 0; }
 .e-n-accordion-item > .e-con.e-con { border: 0; padding: 0 0 1.2rem; max-width: 62ch; }
 

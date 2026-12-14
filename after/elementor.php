@@ -25,7 +25,7 @@ function el_text( $html ) {
 }
 
 function el_button( $text, $url, $class = '' ) {
-	return el_widget( 'button', array( 'text' => $text, 'link' => array( 'url' => $url ), '_css_classes' => $class ) );
+	return el_widget( 'button', array( 'text' => $text, 'link' => array( 'url' => home_url( $url ) ), '_css_classes' => $class ) );
 }
 
 function el_image( $id, $size = 'large', $class = '' ) {
